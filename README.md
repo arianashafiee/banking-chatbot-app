@@ -6,7 +6,6 @@ A Streamlit mock banking assistant with checking, savings, debit card, rewards c
 
 ```zsh
 cd ~/Downloads
-unzip banking_chatbot_app_scrollable_chat_fixed.zip
 cd banking_chatbot_app
 python3 -m pip install -r requirements.txt
 python3 -m streamlit run app.py
