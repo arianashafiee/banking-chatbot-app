@@ -1,0 +1,54 @@
+BALANCES
+Show my balances.
+What is my checking balance?
+What is my available credit?
+
+DEPOSITS / WITHDRAWALS
+Deposit $100 into checking.
+Add one million dollars to savings.
+Withdraw $40 from checking.
+
+TRANSFERS
+Transfer $75 from checking to savings.
+Move all from checking to savings.
+Checking to savings.
+
+REWARDS CARD PAYOFF
+Pay off my rewards credit card.
+Pay my rewards card in full.
+Pay the full balance on my rewards card from checking.
+Make a payment so my rewards card balance is zero.
+I want nothing owed on my reward credit card.
+Add money to my rewards card.
+Add $50 to my rewards card.
+
+REWARDS POINTS
+Show my rewards points.
+How many cashback rewards do I have?
+Redeem my rewards.
+Redeem $25 cashback.
+Use my points for a statement credit.
+Convert my rewards to cash.
+Show my rewards history.
+Charge $120 in groceries on my rewards card.
+
+LOANS
+Can I apply for a loan?
+personal loan for $10,000, income 50k to 70k, credit score 720
+personal loan for $10,000, income 50k to 70k, credit score 0
+accept loan offer
+
+BROADER BANKING
+Pay my electric bill $85.
+Set a travel notice.
+Dispute a charge.
+Order checks.
+Schedule a banker appointment.
+
+Balance synonyms / clarification tests:
+what are my current balances
+show my account summary
+what are my balances
+where do my accounts stand
+what do I owe
+blah money thing
