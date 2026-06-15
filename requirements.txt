@@ -1,2 +1,11 @@
-streamlit>=1.36
-pandas>=2.0
+# Streamlit Cloud: use Python 3.10 or 3.11 in app settings (not 3.13).
+streamlit>=1.36,<2
+pandas>=2.0,<3
+
+# CPU-only PyTorch — required for Streamlit Community Cloud free tier.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.2.2+cpu
+
+transformers>=4.40,<5
+sentencepiece>=0.2.0
+accelerate>=0.27.0

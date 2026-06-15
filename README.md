@@ -1,30 +1,47 @@
 # Banking Chatbot App
 
-A Streamlit mock banking assistant with checking, savings, debit card, rewards credit card, rewards points, card payments, mock loans, bill pay, disputes, travel notices, and appointment prompts.
+A Streamlit mock banking assistant with **Banking77 intent classification** (77 categories).
 
 ## Run
 
 ```zsh
-cd ~/Downloads
-cd banking_chatbot_app
+cd banking-bot/banking_chatbot_app
 python3 -m pip install -r requirements.txt
 python3 -m streamlit run app.py
 ```
 
+## Project structure
+
+```
+banking_chatbot_app/
+├── app.py                      # Streamlit entry point
+├── intent_engine.py            # Backward-compatible re-exports
+└── banking/
+    ├── models.py               # Account/Transaction dataclasses, defaults
+    ├── constants.py            # Routing number, reward categories, loan rules
+    ├── formatting.py           # Money formatting, response cleanup
+    ├── session.py              # Streamlit session state helpers
+    ├── chatbot.py              # Main reply orchestration
+    ├── parsing/
+    │   ├── text.py             # Money/account text parsing
+    │   └── requests.py         # Deposit/transfer/balance request detection
+    ├── intent/
+    │   ├── labels.py           # 77 Banking77 categories + mappings
+    │   ├── classifier.py       # DistilBERT ML classifier
+    │   ├── responses.py        # Per-intent info + vague-message replies
+    │   ├── demo_rules.py       # Keyword-based demo intent rules
+    │   ├── banking77_actions.py# Banking77 → mock action handlers
+    │   └── router.py           # Hybrid intent routing
+    ├── actions/
+    │   ├── accounts.py         # Deposits, transfers, balances, cards
+    │   ├── rewards.py          # Points and redemption
+    │   ├── loans.py            # Mock loan pre-qualification
+    │   └── services.py         # Bill pay, routing, disputes, help
+    └── ui/
+        ├── chat.py             # Scrollable chat widget
+        └── dashboard.py        # Full Streamlit layout
+```
+
 ## Notes
 
-This is a demo only. It uses mock accounts in Streamlit session state and does not connect to real banking systems.
-
-### Rewards credit card payoff prompts
-
-- `Pay off my rewards credit card.`
-- `Pay my rewards card in full.`
-- `Pay the full balance on my rewards card from checking.`
-- `Make a payment so my rewards card balance is zero.`
-- `I want nothing owed on my reward credit card.`
-
-A rewards credit card is paid down; it is not loaded with cash like a prepaid card. In this demo, `add $50 to my rewards card` is treated as a payment toward the credit-card balance.
-
-### Layout update
-
-The Chat tab now keeps the message history inside a scrollable chat window while the Transaction Ledger and Intent Classification panel stay visible on the right. The old Prompt Guide tab is now named Example Prompts.
+Demo only — mock accounts in Streamlit session state, no real banking connections.
