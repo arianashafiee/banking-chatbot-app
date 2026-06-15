@@ -8,8 +8,12 @@
    - **Repository:** your `banking_chatbot_app` repo
    - **Branch:** `main`
    - **Main file path:** `app.py`
-   - **Python version:** `3.11` (important — PyTorch does not support 3.13 on Cloud yet)
+   - **Python version:** `3.11` (**required** — default 3.13 will fail with "Error installing requirements")
 4. Click **Deploy**. First boot downloads the Banking77 model (~1–2 min).
+
+If you already deployed and see **Error installing requirements**:
+1. Open **Manage app → Settings** and set **Python version** to **3.11**
+2. Click **Reboot app** (or redeploy after pushing the latest `requirements.txt`)
 
 No secrets are required; the app uses the public Hugging Face model `lxyuan/banking-intent-distilbert-classifier`.
 
